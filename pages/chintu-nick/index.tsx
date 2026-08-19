@@ -343,7 +343,7 @@ export default function ChintuNickPage({ articles }: { articles: Article[] }) {
                         {/* Main Graph Paper Card Container */}
                         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start relative">
                             {/* Blue Grid Graph Paper Sheet */}
-                            <div className="lg:col-span-8 relative">
+                            <div className="order-2 lg:order-1 lg:col-span-8 relative">
                                 <div className="graph-paper-bg border border-blue-200/80 rounded-2xl p-6 sm:p-8 md:p-10 shadow-2xl relative transform -rotate-1 border-b-8 border-b-zinc-200">
                                     {/* Binder Punch Holes along left edge */}
                                     <div className="absolute top-0 bottom-0 left-2 sm:left-3 flex flex-col justify-between py-6 pointer-events-none">
@@ -429,7 +429,7 @@ export default function ChintuNickPage({ articles }: { articles: Article[] }) {
                             </div>
 
                             {/* Pinned Postage Stamp Photo (Overlapping Right Side) */}
-                            <div className="lg:col-span-4 flex justify-center lg:justify-start relative lg:-ml-8 lg:mt-12 z-20">
+                            <div className="order-1 lg:order-2 lg:col-span-4 flex justify-center lg:justify-start relative lg:-ml-8 lg:mt-12 z-20">
                                 <div className="relative transform rotate-3 hover:rotate-0 transition-transform duration-500">
                                     {/* Red Pushpin */}
                                     <div className="absolute -top-4 left-1/2 -translate-x-1/2 z-30 text-red-600 drop-shadow-lg">
