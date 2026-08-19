@@ -1,0 +1,430 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,700&family=Inter:wght@300;400;500;600;700&family=Caveat:wght@400;500;600;700&family=Special+Elite&family=Permanent+Marker&family=Roboto+Mono:ital,wght@0,400;0,500;1,400;1,500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import './tokens.css';
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--color-dark-bg);
+    color: var(--color-text-primary);
+    overflow-x: hidden;
+}
+
+/* Sugandha Jain Editorial Typography Design System */
+.editorial-prose {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #2b2626;
+    font-size: 16px;
+    line-height: 1.85;
+    letter-spacing: -0.01em;
+}
+
+@media (min-width: 640px) {
+    .editorial-prose {
+        font-size: 17px;
+        line-height: 1.85;
+    }
+}
+
+.editorial-prose strong,
+.editorial-prose b {
+    font-weight: 500;
+    color: #1a1a1a;
+}
+
+.editorial-prose p {
+    margin-bottom: 1rem;
+    color: #2b2626;
+    line-height: 1.75;
+}
+
+.editorial-prose a,
+.editorial-prose u,
+.pencil-underline {
+    color: #2b2626;
+    font-weight: 500;
+    text-decoration: none !important;
+    display: inline;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 36' preserveAspectRatio='none'%3E%3Cpath d='M 4,22 C 35,15 75,26 115,18 C 160,12 205,25 250,16 C 295,11 340,24 385,15 C 425,11 465,23 496,16' stroke='%239ca3af' stroke-width='4.8' stroke-linecap='round' stroke-linejoin='round' fill='none' opacity='0.75'/%3E%3Cpath d='M 8,25 C 45,18 85,28 128,20 C 170,15 215,27 260,18 C 305,13 350,26 395,17 C 435,14 470,25 492,18' stroke='%23b0aaa4' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round' fill='none' opacity='0.6'/%3E%3Cpath d='M 3,18 C 50,26 95,15 142,24 C 190,28 235,14 282,22 C 330,27 375,13 422,21 C 455,24 480,15 497,19' stroke='%23857e78' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' fill='none' opacity='0.45'/%3E%3Cpath d='M 12,26 C 60,19 120,29 180,21 C 240,16 300,28 360,19 C 410,15 460,26 488,20' stroke='%23cbd5e1' stroke-width='1.8' stroke-linecap='round' fill='none' opacity='0.4'/%3E%3C/svg%3E");
+    background-repeat: repeat-x;
+    background-position: left bottom 0px;
+    background-size: 150px 14px;
+    padding-bottom: 5px;
+    transition: color 0.2s ease, background-image 0.2s ease;
+}
+
+.editorial-prose a:hover,
+.pencil-underline:hover {
+    color: #09090b;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 36' preserveAspectRatio='none'%3E%3Cpath d='M 4,22 C 35,15 75,26 115,18 C 160,12 205,25 250,16 C 295,11 340,24 385,15 C 425,11 465,23 496,16' stroke='%2318181b' stroke-width='5.2' stroke-linecap='round' stroke-linejoin='round' fill='none' opacity='0.95'/%3E%3Cpath d='M 8,25 C 45,18 85,28 128,20 C 170,15 215,27 260,18 C 305,13 350,26 395,17 C 435,14 470,25 492,18' stroke='%2327272a' stroke-width='3.8' stroke-linecap='round' stroke-linejoin='round' fill='none' opacity='0.85'/%3E%3Cpath d='M 3,18 C 50,26 95,15 142,24 C 190,28 235,14 282,22 C 330,27 375,13 422,21 C 455,24 480,15 497,19' stroke='%2309090b' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round' fill='none' opacity='0.75'/%3E%3Cpath d='M 12,26 C 60,19 120,29 180,21 C 240,16 300,28 360,19 C 410,15 460,26 488,20' stroke='%233f3f46' stroke-width='2' stroke-linecap='round' fill='none' opacity='0.6'/%3E%3C/svg%3E");
+}
+
+/* Mono Editorial Quote */
+.editorial-prose blockquote {
+    font-family: 'Roboto Mono', monospace;
+    font-size: 0.95rem;
+    line-height: 1.75;
+    color: #1a1a1a;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+    max-width: 680px;
+    margin: 2.5rem auto;
+    padding: 1rem 1.5rem;
+    border: none;
+    background: transparent;
+    letter-spacing: -0.01em;
+}
+
+.editorial-prose blockquote p {
+    margin-bottom: 0 !important;
+    color: #1a1a1a;
+    font-family: 'Roboto Mono', monospace;
+    font-size: 0.95rem;
+    line-height: 1.75;
+    font-style: normal;
+    font-weight: 400;
+}
+
+.editorial-prose h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 500;
+    color: #2b2626;
+    margin-top: 3rem;
+    margin-bottom: 1.25rem;
+    line-height: 1.2;
+}
+
+.editorial-prose h2 {
+    font-family: 'Roboto Mono', monospace;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: #8f8f8f;
+    font-weight: 500;
+    margin-top: 3rem;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.editorial-prose h2::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 9999px;
+    background-color: #b81919;
+    display: inline-block;
+}
+
+.editorial-prose h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.35rem;
+    font-weight: 500;
+    color: #2b2626;
+    margin-top: 2rem;
+    margin-bottom: 0.75rem;
+}
+
+.editorial-prose ul {
+    list-style-type: disc;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+    padding-left: 1.5rem;
+}
+
+.editorial-prose ul li::marker {
+    color: #b81919;
+}
+
+.editorial-prose ol {
+    list-style-type: decimal;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+    padding-left: 1.5rem;
+}
+
+.editorial-prose ol li::marker {
+    font-family: 'Roboto Mono', monospace;
+    font-size: 12px;
+    color: #8f8f8f;
+}
+
+.editorial-prose code {
+    font-family: 'Roboto Mono', monospace;
+    font-size: 12px;
+    padding: 2px 6px;
+    border-radius: 4px;
+    background: #f2f0ea;
+    color: #b81919;
+    border: 1px solid #e5e2da;
+}
+
+/* Newspaper Style Editorial Table */
+.editorial-prose table {
+    width: 100%;
+    max-width: 680px;
+    margin-top: 2rem;
+    margin-bottom: 2.5rem;
+    border-collapse: collapse;
+}
+
+.editorial-prose table tr {
+    border-bottom: 1px solid rgba(43, 38, 38, 0.12);
+    transition: background-color 0.15s ease;
+}
+
+.editorial-prose table tr:hover {
+    background-color: rgba(0, 0, 0, 0.015);
+}
+
+.editorial-prose table tr:last-child {
+    border-bottom: none;
+}
+
+.editorial-prose table td,
+.editorial-prose table th {
+    padding: 0.75rem 0.6rem;
+    vertical-align: top;
+    line-height: 1.5;
+    font-family: 'Roboto Mono', monospace;
+    font-size: 13.5px;
+    color: #1a1a1a;
+}
+
+.editorial-prose table th {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #1a1a1a;
+    font-weight: 600;
+    text-align: left;
+    border-bottom: 1px solid rgba(43, 38, 38, 0.2);
+}
+
+.editorial-prose table td:first-child {
+    padding-left: 0;
+    width: 44%;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #1a1a1a;
+    font-weight: 500;
+}
+
+.editorial-prose table td:last-child {
+    padding-right: 0;
+    color: #1a1a1a;
+    font-weight: 500;
+}
+
+.editorial-prose table td p,
+.editorial-prose table th p {
+    margin-bottom: 0 !important;
+    margin-top: 0 !important;
+    font-family: 'Roboto Mono', monospace !important;
+    font-size: 13.5px !important;
+    line-height: 1.5 !important;
+}
+
+.editorial-prose table a {
+    text-decoration: underline;
+    text-decoration-color: #d1d1d1;
+    text-underline-offset: 3px;
+    font-weight: 500;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', sans-serif;
+}
+
+.font-handwriting {
+    font-family: 'Caveat', cursive;
+}
+
+.font-typewriter {
+    font-family: 'Special Elite', monospace, serif;
+}
+
+.font-marker {
+    font-family: 'Permanent Marker', cursive, sans-serif;
+}
+
+/* Scrapbook Canvas Background */
+.scrapbook-paper-bg {
+    background-color: #f4ede2;
+    background-image: 
+        radial-gradient(rgba(0, 0, 0, 0.03) 1px, transparent 0),
+        linear-gradient(to right, rgba(180, 150, 120, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(180, 150, 120, 0.05) 1px, transparent 1px);
+    background-size: 24px 24px, 32px 32px, 32px 32px;
+}
+
+/* Sugandha Jain Paper Texture Backdrop */
+.sugandha-paper-backdrop {
+    background-color: #ffffff;
+    background-image: url('/images/sugandha-paper-texture.jpg');
+    background-repeat: repeat;
+    background-size: 224px auto;
+    background-blend-mode: multiply;
+}
+
+.sugandha-paper-backdrop ::selection,
+.sugandha-paper-backdrop *::selection {
+    background-color: #d4d4d8 !important;
+    color: #09090b !important;
+}
+
+/* Spiral Notebook Lined Paper */
+.lined-paper-bg {
+    background-color: #fffef9;
+    background-image: linear-gradient(#e2e8f0 1px, transparent 1px);
+    background-size: 100% 28px;
+}
+
+/* Blue Grid Graph Paper (Math Notebook Style) */
+.graph-paper-bg {
+    background-color: #ffffff;
+    background-image: 
+        linear-gradient(to right, rgba(147, 197, 253, 0.35) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(147, 197, 253, 0.35) 1px, transparent 1px);
+    background-size: 22px 22px;
+}
+
+/* Green Washi Tape Badge */
+.green-tape-strip {
+    background-color: #86efac;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+    border-left: 2px dashed #4ade80;
+    border-right: 2px dashed #4ade80;
+}
+
+/* Postage Stamp Scalloped Edge */
+.postage-stamp-scallop {
+    background: #ffffff;
+    padding: 10px;
+    filter: drop-shadow(0 10px 20px rgba(0,0,0,0.18));
+    border: 4px solid #ffffff;
+    outline: 2px dashed #d1d5db;
+}
+
+/* Green Cutting Mat Background */
+.cutting-mat-bg {
+    background-color: #0c3624;
+    background-image: 
+        linear-gradient(to right, rgba(255, 255, 255, 0.15) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.15) 1px, transparent 1px),
+        linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+    background-size: 36px 36px, 36px 36px, 9px 9px, 9px 9px;
+}
+
+/* Postage Stamp Border Effect */
+.postage-stamp-border {
+    background: #ffffff;
+    padding: 8px;
+    border: 2px dashed #d1d5db;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12), inset 0 0 0 4px #f9fafb;
+}
+
+/* Tape Strip Effect */
+.tape-strip {
+    background-color: rgba(245, 240, 220, 0.7);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    backdrop-filter: blur(1px);
+    border-left: 1px dashed rgba(200, 190, 170, 0.5);
+    border-right: 1px dashed rgba(200, 190, 170, 0.5);
+}
+
+/* Custom Premium Scrollbar for Light Theme */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #faf9f6;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #d4d4d8;
+    border-radius: 9999px;
+    border: 2px solid #faf9f6;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #a1a1aa;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+@layer components {
+    .btn-primary {
+        @apply border border-black/10 text-zinc-900 bg-white/80 hover:border-amber-600 hover:shadow-[0_0_15px_rgba(217,119,6,0.15)] hover:bg-amber-600 hover:text-white transition-all duration-300 ease-out rounded-lg font-medium tracking-wide;
+    }
+    
+    .text-gradient {
+        @apply bg-clip-text text-transparent bg-gradient-to-r from-amber-700 via-amber-800 to-amber-900;
+    }
+
+    .text-gradient-purple {
+        @apply bg-clip-text text-transparent bg-gradient-to-r from-purple-700 via-pink-700 to-indigo-900;
+    }
+    
+    .glass-card {
+        @apply bg-white/85 border border-black/[0.05] hover:border-black/[0.1] hover:bg-white transition-all duration-300 rounded-xl shadow-sm;
+    }
+}
+
+/* Custom Ambient Glow Animation (GPU optimized static/opacity) */
+.ambient-glow-1 {
+    opacity: 0.18;
+}
+
+.ambient-glow-2 {
+    opacity: 0.14;
+}
+
+/* React Slick overrides to fit off-white theme */
+.slick-prev:before,
+.slick-next:before {
+    display: none !important;
+}
+
+.slick-dots {
+    position: absolute !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    bottom: -30px !important;
+    width: auto !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.slick-dots li {
+    margin: 0 4px !important;
+}
+
+.slick-dots li button:before {
+    color: black !important;
+    opacity: 0.25 !important;
+}
+
+.slick-dots li.slick-active button:before {
+    color: #d97706 !important;
+    opacity: 0.9 !important;
+}

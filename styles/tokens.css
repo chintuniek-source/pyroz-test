@@ -1,0 +1,22 @@
+:root {
+  /* Colors */
+  --color-dark-bg: #faf9f6;
+  --color-dark-surface: rgba(255, 255, 255, 0.7);
+  --color-dark-accent: #b45309;
+  --color-dark-text: #18181b;
+
+  --color-accent-1: #b45309;
+  --color-surface-1: #f5f4f0;
+  --color-text-primary: #18181b;
+  --color-text-secondary: #52525b;
+  /* Premium Amber/Gold optimized for light contrast */
+  --color-brand-primary: #d97706;
+  --color-border: rgba(0, 0, 0, 0.06);
+
+  /* Shape */
+  --radius: 16px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.06);
+}
