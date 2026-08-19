@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { FaChevronLeft, FaChevronRight, FaBookOpen } from 'react-icons/fa';
+import { FaBookOpen } from 'react-icons/fa';
 
 export interface JournalSpread {
     id: number;
@@ -756,33 +756,6 @@ export default function JournalBook() {
                             className="pointer-events-none absolute inset-0 z-40 rounded-[6px] ring-1 ring-black/10"
                         />
 
-                        {/* Page Turn Hint Buttons (Appear on Hover) */}
-                        <div className="absolute left-3 top-1/2 -translate-y-1/2 z-40 opacity-0 group-hover:opacity-90 transition-opacity duration-300">
-                            <button
-                                type="button"
-                                aria-label="Previous spread"
-                                onClick={(e) => {
-                                    e.stopPropagation();
-                                    flip('prev');
-                                }}
-                                className="w-10 h-10 rounded-full bg-black/60 hover:bg-black/85 text-white flex items-center justify-center backdrop-blur-sm transition-transform active:scale-95 shadow-lg"
-                            >
-                                <FaChevronLeft className="text-sm -translate-x-0.5" />
-                            </button>
-                        </div>
-                        <div className="absolute right-3 top-1/2 -translate-y-1/2 z-40 opacity-0 group-hover:opacity-90 transition-opacity duration-300">
-                            <button
-                                type="button"
-                                aria-label="Next spread"
-                                onClick={(e) => {
-                                    e.stopPropagation();
-                                    flip('next');
-                                }}
-                                className="w-10 h-10 rounded-full bg-black/60 hover:bg-black/85 text-white flex items-center justify-center backdrop-blur-sm transition-transform active:scale-95 shadow-lg"
-                            >
-                                <FaChevronRight className="text-sm translate-x-0.5" />
-                            </button>
-                        </div>
                     </div>
                 </div>
 
